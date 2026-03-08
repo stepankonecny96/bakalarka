@@ -1,0 +1,13 @@
+*.pem
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+__pycache__/
+.env
+.DS_Store
+VYSLEDKY_TESTU.md
+screenshots/
+*.mov
+*.mp4
